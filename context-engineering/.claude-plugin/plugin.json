@@ -1,0 +1,8 @@
+{
+  "name": "context-engineering",
+  "description": "Subset (4 of 19 skills) of muratcankoylan/Agent-Skills-for-Context-Engineering @ d9202c7 (MIT): advanced-evaluation, evaluation, instruction-surface-security, context-optimization.",
+  "version": "2.6.0-vicepulse.1",
+  "author": { "name": "Muratcan Koylan" },
+  "license": "MIT",
+  "skills": "./skills/"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "t3code-vetted",
+  "description": "Third-party plugins recommended by the T3 Code Enhanced fork. Each is MIT-licensed, scanned and pinned to the commit named in its description. Not affiliated with the authors.",
+  "owner": {
+    "name": "Stefan7kk"
+  },
+  "plugins": [
+    {
+      "name": "ffmpeg-skill",
+      "source": "./ffmpeg-skill",
+      "description": "kajisho5/ffmpeg-skill 4.4.1, plugin branch 4659004 (built from 2291d02), MIT. Skill only: no hooks, MCP server not auto-registered."
+    },
+    {
+      "name": "context-engineering",
+      "source": "./context-engineering",
+      "description": "4 of 19 skills from muratcankoylan/Agent-Skills-for-Context-Engineering @ d9202c7 (MIT): advanced-evaluation, evaluation, instruction-surface-security, context-optimization."
+    },
+    {
+      "name": "craft-anything",
+      "source": "./craft-anything",
+      "description": "storytold/craft-anything @ 3d5eb25 (MIT OR Apache-2.0): its agent skill only. The MCP server is the signed v0.6.1 portable build, registered with `claude mcp add`."
+    },
+    {
+      "name": "caveman",
+      "source": "./caveman",
+      "description": "JuliusBrussee/caveman @ e74a11c (Apache-2.0 / MIT). Skill only: no hooks."
+    }
+  ]
+}
